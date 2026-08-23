@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>株式会社中京スポーツ施設｜スポーツ施設の設計・施工・管理｜愛知・名古屋</title>
+<meta name="description" content="愛知県尾張旭市の中京スポーツ施設は、陸上競技場・野球場・サッカー場・テニスコート・校庭などスポーツ施設の設計・施工・維持管理を行う専門建設業です。1977年創業、特定建設業許可（愛知県知事（特）第73649号）。">
+<link rel="canonical" href="https://shogohukunaga.github.io/chukyo-sports/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社中京スポーツ施設">
+<meta property="og:title" content="株式会社中京スポーツ施設｜スポーツ施設の設計・施工・管理｜愛知・名古屋">
+<meta property="og:description" content="愛知県尾張旭市の中京スポーツ施設は、陸上競技場・野球場・サッカー場・テニスコート・校庭などスポーツ施設の設計・施工・維持管理を行う専門建設業です。1977年創業、特定建設業許可（愛知県知事（特）第73649号）。">
+<meta property="og:url" content="https://shogohukunaga.github.io/chukyo-sports/">
+<meta property="og:image" content="https://shogohukunaga.github.io/chukyo-sports/image/hero.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;700;800;900&display=swap">
+<style>
+/* ========== tokens (design-spec 1.配色 / 2.タイポ / 3.骨格) ========== */
+:root{
+  --brand:#006CB7; --brand-d:#00518C; --brand-dd:#003D6B;
+  --ground:#EEF1F4; --off:#F7F7F8;
+  --ink:#1C1C1C; --sub:#4B4B4B; --faint:#707070; --green:#00A273;
+  --maxw:1360px; --col:850px; --narrow:770px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --rule:rgba(112,112,112,.25);
+  --jp:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --en:Montserrat,"Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:#fff;color:var(--ink);overflow-x:hidden;
+  font-family:var(--jp);font-size:16px;line-height:1.8;letter-spacing:.02em;
+  -webkit-font-smoothing:antialiased;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:.01em;}
+p{margin:0 0 1.2em;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 40px;}
+.col{max-width:var(--col);}
+.narrow{max-width:var(--narrow);}
+.line{display:inline-block;}
+.tnum{font-family:var(--en);font-weight:800;font-variant-numeric:tabular-nums;}
+
+/* ---------- グレイン（spec 7） ---------- */
+.grain{position:relative;}
+.grain>*{position:relative;z-index:1;}
+.grain::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+
+/* ---------- 内側1px枠＋左上斜め面取り（spec 3 / 7） ---------- */
+.frame{position:fixed;inset:12px;z-index:80;pointer-events:none;
+  border:1px solid rgba(0,108,183,.30);
+  clip-path:polygon(28px 0,100% 0,100% 100%,0 100%,0 28px);}
+
+/* ---------- 縦組み英字ラベル（spec 7） ---------- */
+.vert{writing-mode:vertical-rl;text-orientation:mixed;font-family:var(--en);
+  font-size:11px;font-weight:700;letter-spacing:.2em;}
+
+/* ---------- 英字キッカー（spec 2） ---------- */
+.en{display:block;font-family:var(--en);font-size:16px;font-weight:700;
+  letter-spacing:.14em;color:var(--brand);margin-bottom:14px;text-transform:uppercase;}
+.on-dark .en,.en.on-dark{color:#fff;}
+
+/* ---------- ボタン（spec 5・影なし） ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  width:300px;height:60px;border-radius:30px;font-size:16px;font-weight:800;
+  font-family:var(--jp);letter-spacing:.04em;cursor:pointer;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+  box-shadow:none;border:1px solid transparent;}
+.btn svg{transition:transform .3s var(--ease);}
+.btn:hover svg{transform:translateX(4px);}
+.btn-fill{background:var(--brand);color:#fff;}
+.btn-fill:hover{background:var(--brand-dd);}
+.btn-onblue{background:#fff;color:var(--brand-dd);border-color:var(--brand-dd);}
+.btn-onblue:hover{background:transparent;color:#fff;border-color:#fff;}
+.btn-ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand);color:#fff;}
+.btn-sq{width:auto;height:40px;border-radius:0;padding:0 22px;font-size:14px;
+  background:var(--ink);color:#fff;border:1px solid #fff;}
+.btn-sq:hover{background:#fff;color:var(--ink);border-color:var(--ink);}
+.tlink{color:var(--brand);font-weight:700;
+  background-image:linear-gradient(var(--brand),var(--brand));
+  background-repeat:no-repeat;background-position:0 100%;background-size:100% 1px;
+  transition:background-size .3s var(--ease);}
+.tlink:hover{background-size:0 1px;}
+
+/* ---------- 斜め切りブロック（spec 7） ---------- */
+.slash{clip-path:polygon(56px 0,100% 0,100% 100%,0 100%);}
+
+/* ---------- ヘッダー（sticky） ---------- */
+header.site{position:sticky;top:0;z-index:70;background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;
+  height:82px;position:relative;}
+.brand{display:flex;flex-direction:column;line-height:1.15;}
+.brand .jp{font-size:19px;font-weight:800;letter-spacing:.06em;color:var(--brand-dd);white-space:nowrap;}
+.brand .rom{font-family:var(--en);font-size:9px;font-weight:700;letter-spacing:.2em;color:var(--faint);margin-top:4px;}
+nav.main ul{display:flex;gap:24px;align-items:center;}
+nav.main a{font-size:14px;font-weight:700;letter-spacing:.02em;padding:6px 0;position:relative;white-space:nowrap;}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+  background:var(--brand);transition:width .3s var(--ease);}
+nav.main a:hover::after,nav.main a.active::after{width:100%;}
+nav.main a.active{color:var(--brand);}
+.nrom{display:none;}
+.hd-cta{display:flex;align-items:center;gap:18px;}
+.hd-tel{display:flex;flex-direction:column;line-height:1.1;}
+.hd-tel .lbl{font-family:var(--en);font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--faint);}
+.hd-tel .num{font-family:var(--en);font-size:21px;font-weight:800;color:var(--brand-dd);letter-spacing:.01em;white-space:nowrap;}
+.hd-btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 24px;white-space:nowrap;
+  border-radius:22px;background:var(--brand);color:#fff;font-size:14px;font-weight:800;
+  transition:background .3s var(--ease);}
+.hd-btn:hover{background:var(--brand-dd);}
+.hamb{display:none;width:44px;height:44px;border:1px solid var(--brand);background:#fff;
+  border-radius:50%;cursor:pointer;position:relative;z-index:90;}
+.hamb span{position:absolute;left:12px;width:20px;height:1.5px;background:var(--brand);
+  transition:.3s var(--ease);}
+.hamb span:nth-child(1){top:16px;} .hamb span:nth-child(2){top:21px;} .hamb span:nth-child(3){top:26px;}
+.hamb.open span:nth-child(1){top:21px;transform:rotate(45deg);}
+.hamb.open span:nth-child(2){opacity:0;}
+.hamb.open span:nth-child(3){top:21px;transform:rotate(-45deg);}
+
+/* ---------- ヒーロー（spec 4） ---------- */
+.hero{position:relative;min-height:720px;height:100vh;max-height:960px;
+  background:var(--brand);color:#fff;overflow:hidden;
+  display:flex;align-items:center;}
+.hero::before{content:"";position:absolute;inset:0;z-index:0;
+  background:linear-gradient(180deg,rgba(238,241,244,.20),rgba(0,108,183,0) 42%);}
+.hero .hero-slash{position:absolute;top:0;right:0;width:44%;height:210px;z-index:1;
+  background:var(--brand-d);clip-path:polygon(120px 0,100% 0,100% 100%,0 100%);}
+.hero .hero-frame{position:absolute;inset:26px;z-index:4;pointer-events:none;
+  border:1px solid rgba(255,255,255,.45);
+  clip-path:polygon(28px 0,100% 0,100% 100%,0 100%,0 28px);}
+.hero .wrap{position:relative;z-index:5;width:100%;}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;}
+.hero h1{font-size:clamp(40px,5vw,80px);font-weight:900;line-height:1.1;letter-spacing:-.02em;}
+.hero h1 .line{display:block;white-space:nowrap;}
+.hero h1 .line:nth-child(2){margin-left:64px;}
+.hero .lead{margin:32px 0 40px;font-size:16px;line-height:1.8;color:rgba(255,255,255,.92);}
+.hero .cta-row{display:flex;gap:16px;flex-wrap:wrap;}
+.hero-photo{position:relative;}
+.hero-photo img{width:100%;height:440px;object-fit:cover;}
+.hero-photo::after{content:"";position:absolute;inset:0;background:rgba(0,61,107,.12);}
+.ticket{position:absolute;right:-8px;bottom:-56px;z-index:6;width:352px;background:#fff;color:var(--ink);
+  padding:22px 26px;transform:rotate(-4deg);}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;
+  border-radius:50%;background:var(--brand);transform:translateY(-50%);}
+.ticket::before{left:-9px;} .ticket::after{right:-9px;}
+.ticket .row{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-top:1px solid var(--rule);}
+.ticket .row:first-of-type{border-top:0;padding-top:0;}
+.tk-lbl{font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.16em;color:var(--faint);
+  display:block;margin-bottom:4px;}
+.tk-val{font-family:var(--en);font-size:28px;font-weight:800;color:var(--brand);line-height:1;}
+.tk-val.sm{font-family:var(--jp);font-size:13px;font-weight:700;color:var(--ink);line-height:1.5;}
+.hero-badge{position:absolute;left:40px;bottom:56px;z-index:5;background:var(--brand-dd);color:#fff;
+  padding:16px 20px;font-family:var(--en);font-size:15px;font-weight:800;letter-spacing:.06em;line-height:1.25;}
+.hero-badge .arw{display:block;margin-top:8px;}
+.scrolldown{position:absolute;left:40px;top:50%;transform:translateY(-50%);z-index:5;
+  display:flex;flex-direction:column;align-items:center;gap:12px;color:#fff;}
+.scrolldown i{display:block;width:1px;height:64px;background:rgba(255,255,255,.6);
+  transform-origin:top;animation:sd 1.6s var(--ease) infinite;}
+@keyframes sd{0%{transform:scaleY(.2);}50%{transform:scaleY(1);}100%{transform:scaleY(.2);}}
+.side-rom{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:60;
+  color:var(--brand);opacity:.55;pointer-events:none;}
+
+/* ---------- セクション ---------- */
+.sec{padding:140px 0;position:relative;}
+.sec.tight{padding:100px 0;}
+.sec-ground{background:var(--ground);}
+.sec-off{background:var(--off);}
+.sec-dark{background:var(--brand-d);color:#fff;}
+.sec-darker{background:var(--brand-dd);color:#fff;}
+.sec-dark h2,.sec-darker h2{color:#fff;}
+.sec-dark .en,.sec-darker .en{color:#fff;}
+.sec-head{margin-bottom:64px;}
+.sec-head h2{font-size:60px;line-height:1.33;color:var(--brand);}
+.sec-head h2 .line{display:block;}
+.sec-head p{margin-top:22px;max-width:var(--col);color:var(--sub);}
+.sec-dark .sec-head p,.sec-darker .sec-head p{color:rgba(255,255,255,.86);}
+.secnum{position:absolute;left:14px;top:140px;color:var(--brand);opacity:.5;}
+
+/* ---------- リード＋データ ---------- */
+.lead-body{max-width:var(--col);font-size:17px;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;
+  border-top:1px solid var(--rule);}
+.stat{padding:32px 24px 0;border-right:1px solid var(--rule);}
+.stat:last-child{border-right:0;}
+.stat .en{margin-bottom:10px;font-size:11px;letter-spacing:.16em;color:var(--faint);}
+.stat .num{font-family:var(--en);font-size:56px;font-weight:800;color:var(--brand);line-height:1;}
+.stat .num small{font-size:20px;margin-left:6px;}
+.stat .cap{margin:12px 0 0;font-size:14px;color:var(--sub);}
+.stat .num u{text-decoration:none;border-bottom:3px solid var(--green);}
+
+/* ---------- カードグリッド ---------- */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--rule);}
+.grid3>*{background:#fff;}
+.sec-ground .grid3>*{background:var(--ground);}
+.gcard{padding:40px 32px;transition:background .3s var(--ease);}
+.gcard:hover{background:var(--off);}
+.bcircle{width:76px;height:76px;border-radius:50%;border:1px solid var(--brand);
+  display:grid;place-items:center;margin-bottom:24px;transition:.3s var(--ease);}
+.gcard:hover .bcircle{background:var(--brand);}
+.gcard:hover .bcircle svg{stroke:#fff;}
+.bcircle svg{stroke:var(--brand);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;
+  transition:stroke .3s var(--ease);}
+.gcard h3{font-size:24px;margin-bottom:10px;}
+.gcard .rom{font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.16em;
+  color:var(--faint);margin-bottom:14px;}
+.gcard p{font-size:14px;color:var(--sub);margin:0;}
+
+/* ---------- 実績（濃色帯・裁ち落とし） ---------- */
+.works-band{background:var(--brand-dd);color:#fff;padding:140px 0 0;position:relative;}
+.works-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:64px;}
+.wfig{margin:0;position:relative;overflow:hidden;}
+.wfig img{width:100%;height:300px;object-fit:cover;transition:transform .6s var(--ease);}
+.wfig::after{content:"";position:absolute;left:0;right:0;bottom:0;height:0;
+  background:linear-gradient(transparent,rgba(0,108,183,.85));transition:height .6s var(--ease);}
+.wfig:hover img{transform:scale(1.04);}
+.wfig:hover::after{height:40%;}
+.wfig figcaption{position:absolute;left:20px;bottom:18px;z-index:2;font-size:14px;font-weight:700;}
+.wfig figcaption .rom{display:block;font-family:var(--en);font-size:10px;font-weight:700;
+  letter-spacing:.16em;opacity:.8;margin-bottom:4px;}
+.client-list{display:flex;flex-wrap:wrap;gap:0 40px;margin-top:40px;padding-top:28px;
+  border-top:1px solid rgba(255,255,255,.3);}
+.client-list li{font-size:16px;font-weight:700;padding:6px 0;}
+.client-list li::before{content:"";display:inline-block;width:22px;height:1px;
+  background:var(--green);vertical-align:middle;margin-right:12px;}
+
+/* ---------- フロー（大連番） ---------- */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--rule);}
+.fstep{background:var(--ground);padding:44px 28px 40px;position:relative;overflow:hidden;}
+.fstep .bg{position:absolute;right:12px;top:-6px;font-family:var(--en);font-size:80px;
+  font-weight:800;color:var(--brand);opacity:.15;line-height:1;}
+.fstep .cn{width:52px;height:52px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-family:var(--en);font-weight:800;font-size:15px;margin-bottom:22px;}
+.fstep h3{font-size:20px;margin-bottom:10px;position:relative;}
+.fstep p{font-size:14px;color:var(--sub);margin:0;position:relative;}
+
+/* ---------- 2カラム（下層の本文＋図版 / 並列情報） ---------- */
+.split{display:grid;grid-template-columns:1fr 44%;gap:48px;align-items:start;}
+.half{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--rule);max-width:1080px;}
+.duo>div{background:#fff;padding:36px 32px;}
+
+/* ---------- 舗装材リスト ---------- */
+.matlist{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;}
+.matrow{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;
+  padding:26px 0;border-bottom:1px solid var(--rule);}
+.matrow .no{font-family:var(--en);font-size:13px;font-weight:800;color:var(--brand);padding-top:5px;}
+.matrow h3{font-size:19px;margin-bottom:6px;}
+.matrow p{font-size:14px;color:var(--sub);margin:0;}
+.tag{display:inline-block;font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.14em;
+  border-radius:4px;padding:3px 9px;margin-left:10px;vertical-align:2px;
+  background:var(--green);color:#fff;}
+.tag.cert{background:var(--brand);}
+.matfig{margin:72px auto 0;max-width:var(--col);}
+.matfig figcaption{margin-top:14px;font-size:13px;color:var(--faint);text-align:center;}
+
+/* ---------- 選ばれる理由 ---------- */
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:rgba(255,255,255,.24);}
+.wcell{background:var(--brand-d);padding:48px 44px;}
+.wcell .cn{width:64px;height:64px;border-radius:50%;border:1px solid rgba(255,255,255,.6);
+  display:grid;place-items:center;font-family:var(--en);font-weight:800;font-size:15px;margin-bottom:24px;}
+.wcell h3{font-size:24px;margin-bottom:12px;}
+.wcell p{font-size:15px;color:rgba(255,255,255,.86);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:var(--col);}
+.faq details{border-bottom:1px solid var(--rule);}
+.faq summary{list-style:none;cursor:pointer;padding:26px 44px 26px 0;position:relative;
+  font-size:18px;font-weight:700;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::before{content:"Q";font-family:var(--en);font-weight:800;color:var(--brand);margin-right:16px;}
+.faq summary::after{content:"";position:absolute;right:8px;top:34px;width:14px;height:14px;
+  border-right:1.5px solid var(--brand);border-bottom:1.5px solid var(--brand);
+  transform:rotate(45deg);transition:transform .3s var(--ease);}
+.faq details[open] summary::after{transform:rotate(-135deg);top:38px;}
+.faq .ans{padding:0 0 26px 34px;color:var(--sub);font-size:15px;}
+
+/* ---------- 定義リスト・表 ---------- */
+.deflist{border-top:1px solid var(--rule);}
+.deflist .row{display:grid;grid-template-columns:220px 1fr;gap:24px;
+  padding:22px 4px;border-bottom:1px solid var(--rule);}
+.deflist dt{margin:0;font-weight:700;color:var(--brand-dd);font-size:15px;}
+.deflist dd{margin:0;}
+.htable{width:100%;border-collapse:collapse;font-size:15px;}
+.htable th,.htable td{border-bottom:1px solid var(--rule);padding:16px 12px;text-align:left;vertical-align:top;}
+.htable thead th{background:var(--brand-d);color:#fff;font-weight:700;border-bottom:0;}
+.htable tbody th{width:210px;font-weight:700;color:var(--brand-dd);white-space:nowrap;}
+.htable tbody tr:nth-child(even){background:var(--off);}
+.scroller{overflow-x:auto;}
+
+/* ---------- 沿革 ---------- */
+.hist{border-top:1px solid var(--rule);}
+.hist .row{display:grid;grid-template-columns:180px 1fr;gap:28px;padding:20px 4px;
+  border-bottom:1px solid var(--rule);}
+.hist .yr{font-family:var(--en);font-size:15px;font-weight:800;color:var(--brand);}
+.hist .yr small{display:block;font-family:var(--jp);font-size:11px;font-weight:400;color:var(--faint);
+  letter-spacing:.04em;margin-top:2px;}
+
+/* ---------- ギャラリー ---------- */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+.gal figure{margin:0;position:relative;overflow:hidden;}
+.gal img{width:100%;height:260px;object-fit:cover;transition:transform .6s var(--ease);}
+.gal figure::after{content:"";position:absolute;left:0;right:0;bottom:0;height:0;
+  background:linear-gradient(transparent,rgba(0,108,183,.85));transition:height .6s var(--ease);}
+.gal figure:hover img{transform:scale(1.04);}
+.gal figure:hover::after{height:40%;}
+.gal figcaption{position:absolute;left:18px;bottom:16px;z-index:2;color:#fff;font-size:13px;font-weight:700;}
+
+/* ---------- フォーム ---------- */
+.form{max-width:var(--narrow);}
+.note{background:var(--ground);padding:22px 26px;font-size:14px;color:var(--sub);margin-bottom:36px;
+  border-left:3px solid var(--brand);}
+.field{margin-bottom:26px;}
+.field label{display:block;font-weight:700;font-size:15px;margin-bottom:10px;}
+.must{display:inline-block;background:var(--brand);color:#fff;font-family:var(--en);font-size:10px;
+  font-weight:700;letter-spacing:.1em;border-radius:4px;padding:2px 8px;margin-left:10px;vertical-align:2px;}
+.field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:15px;
+  padding:14px 16px;border:1px solid var(--rule);border-radius:4px;background:#fff;color:var(--ink);}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.req{background:#FFF4D6;border:1px solid #E4C567;color:#8A6D00;font-size:11px;
+  padding:1px 7px;border-radius:4px;font-weight:700;}
+
+/* ---------- CTA帯 ---------- */
+.ctaband{background:var(--brand-dd);color:#fff;padding:110px 0;position:relative;overflow:hidden;}
+.ctaband .cslash{position:absolute;top:0;right:0;width:38%;height:100%;z-index:0;
+  background:rgba(255,255,255,.05);clip-path:polygon(160px 0,100% 0,100% 100%,0 100%);}
+.ctaband h2{font-size:44px;line-height:1.35;margin-bottom:18px;}
+.ctaband .tels{display:flex;gap:56px;flex-wrap:wrap;margin:40px 0 36px;}
+.ctaband .tel .lbl{font-family:var(--en);font-size:11px;font-weight:700;letter-spacing:.16em;
+  opacity:.8;display:block;margin-bottom:6px;}
+.ctaband .tel a{font-family:var(--en);font-size:38px;font-weight:800;letter-spacing:.01em;}
+.ctaband .tel .sub{font-size:13px;opacity:.8;}
+
+/* ---------- 下層ページヘッダー ---------- */
+.phead{position:relative;padding:120px 0 96px;color:#fff;overflow:hidden;
+  background:linear-gradient(rgba(0,61,107,.62),rgba(0,61,107,.62)),
+             var(--phead-img) center/cover no-repeat;}
+.phead .pslash{position:absolute;top:0;right:0;width:36%;height:100%;z-index:0;
+  background:rgba(0,108,183,.35);clip-path:polygon(140px 0,100% 0,100% 100%,0 100%);}
+.phead .wrap{position:relative;z-index:2;}
+.phead h1{font-size:52px;line-height:1.3;}
+.phead .en{color:#fff;}
+.crumb{margin-top:26px;font-size:13px;color:rgba(255,255,255,.82);}
+.crumb a:hover{color:#fff;text-decoration:underline;}
+.crumb span{margin:0 10px;opacity:.55;}
+
+/* ---------- 追従CTA（spec 9 / 11） ---------- */
+.fixcta{position:fixed;right:0;bottom:26px;z-index:75;display:flex;align-items:center;gap:14px;
+  background:var(--brand-dd);color:#fff;padding:16px 26px;font-weight:800;font-size:15px;
+  transform:translateY(140%);transition:transform .4s var(--ease);}
+.fixcta.show{transform:translateY(0);}
+.fixcta .rom{font-family:var(--en);font-size:10px;letter-spacing:.16em;opacity:.8;display:block;}
+.spcta{display:none;}
+
+/* ---------- フッター ---------- */
+footer.site{background:var(--ink);color:rgba(255,255,255,.72);font-size:14px;padding:80px 0 32px;}
+footer.site .ftop{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;}
+footer.site .fname{font-size:22px;font-weight:800;color:#fff;letter-spacing:.06em;}
+footer.site .from{font-family:var(--en);font-size:10px;font-weight:700;letter-spacing:.2em;
+  color:var(--faint);margin:8px 0 26px;}
+footer.site .fadr{margin-bottom:22px;line-height:1.9;}
+footer.site .fadr b{color:#fff;font-size:13px;letter-spacing:.06em;}
+footer.site .flinks{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;}
+footer.site .flinks a{padding:5px 0;}
+footer.site .flinks a:hover{color:#fff;}
+footer.site .lic{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);
+  font-size:12px;color:var(--faint);line-height:1.9;}
+footer.site .copy{margin-top:16px;font-family:var(--en);font-size:11px;letter-spacing:.1em;color:var(--faint);}
+
+/* ---------- スクロール演出（spec 9） ---------- */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);}
+.rv.in{opacity:1;transform:none;}
+
+/* ---------- レスポンシブ（spec 11） ---------- */
+@media(max-width:1024px){
+  .wrap{padding:0 28px;}
+  .sec{padding:100px 0;}
+  .sec-head h2{font-size:40px;line-height:1.4;}
+  .hero h1{font-size:clamp(38px,5.4vw,64px);}
+  .grid3{grid-template-columns:1fr 1fr;}
+  .flow{grid-template-columns:1fr 1fr;}
+  .works-strip{grid-template-columns:1fr 1fr;}
+  .gal{grid-template-columns:1fr 1fr;}
+  .matlist{grid-template-columns:1fr;gap:0;}
+  .split,.half,.duo{grid-template-columns:1fr;gap:32px;}
+  footer.site .ftop{grid-template-columns:1fr;gap:36px;}
+  .side-rom{display:none;}
+}
+@media(max-width:768px){
+  .wrap{padding:0 20px;}
+  /* backdrop-filter は fixed 子孫の包含ブロックを作るため、SPナビ用に解除する */
+  header.site{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff;}
+  header.site .wrap{height:68px;}
+  nav.main{position:fixed;inset:0;background:var(--brand);z-index:85;
+    display:flex;align-items:center;padding:0 32px;overflow-y:auto;
+    opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity .35s var(--ease),visibility 0s linear .35s;}
+  nav.main.open{opacity:1;visibility:visible;pointer-events:auto;
+    transition:opacity .35s var(--ease),visibility 0s linear 0s;}
+  nav.main ul{flex-direction:column;align-items:flex-start;gap:0;width:100%;}
+  nav.main li{width:100%;border-bottom:1px solid rgba(255,255,255,.28);}
+  nav.main a{display:block;padding:20px 0;color:#fff;font-size:22px;font-weight:800;}
+  nav.main a::after{display:none;}
+  nav.main a.active{color:#fff;opacity:.7;}
+  nav.main .nrom{display:block;font-family:var(--en);font-size:9px;font-weight:700;
+    letter-spacing:.2em;opacity:.7;margin-bottom:2px;}
+  .hamb{display:block;}
+  .hd-cta{display:none;}
+  .frame{inset:8px;}
+  .hero{height:88vh;min-height:600px;padding-bottom:96px;}
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+  .hero h1{font-size:40px;}
+  .hero h1 .line:nth-child(2){margin-left:28px;}
+  .hero .lead{margin:22px 0 28px;font-size:15px;}
+  .hero-photo img{height:210px;}
+  .hero .hero-slash{width:70%;height:130px;}
+  .hero .hero-frame{inset:14px;}
+  .ticket{position:relative;right:auto;bottom:auto;width:100%;max-width:340px;margin:-40px auto 0;transform:rotate(-2deg);}
+  .hero-badge,.scrolldown{display:none;}
+  .btn{width:100%;max-width:340px;height:56px;}
+  .sec{padding:72px 0;}
+  .sec-head{margin-bottom:40px;}
+  .sec-head h2{font-size:30px;}
+  .en{font-size:13px;}
+  .secnum{display:none;}
+  .stats{grid-template-columns:1fr;}
+  .stat{border-right:0;border-bottom:1px solid var(--rule);padding:24px 0;}
+  .stat:last-child{border-bottom:0;}
+  .stat .num{font-size:44px;}
+  .grid3,.flow,.works-strip,.gal,.why{grid-template-columns:1fr;}
+  .split,.half,.duo{grid-template-columns:1fr;gap:28px;}
+  .duo>div{padding:28px 22px;}
+  .gcard{padding:32px 24px;}
+  .wcell{padding:36px 24px;}
+  .wfig img{height:220px;}
+  .gal img{height:200px;}
+  .client-list{gap:0;flex-direction:column;}
+  .deflist .row,.hist .row{grid-template-columns:1fr;gap:6px;}
+  .htable tbody th{width:auto;white-space:normal;}
+  .ctaband{padding:72px 0 96px;}
+  .ctaband h2{font-size:28px;}
+  .ctaband .tels{gap:28px;flex-direction:column;margin:28px 0;}
+  .ctaband .tel a{font-size:30px;}
+  .phead{padding:72px 0 60px;}
+  .phead h1{font-size:30px;}
+  .works-band{padding:72px 0 0;}
+  .fixcta{display:none;}
+  .spcta{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:75;height:60px;}
+  .spcta a{display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;
+    font-size:15px;font-weight:800;}
+  .spcta .a1{background:var(--brand-dd);}
+  .spcta .a2{background:var(--brand);}
+  body{padding-bottom:60px;}
+  footer.site{padding:60px 0 28px;}
+  footer.site .flinks{grid-template-columns:1fr;}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;}
+  .rv{opacity:1!important;transform:none!important;}
+  html{scroll-behavior:auto;}
+}
+
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "株式会社中京スポーツ施設",
+  "alternateName": "中京スポーツ施設",
+  "url": "https://shogohukunaga.github.io/chukyo-sports/",
+  "email": "css@chukyosports.com",
+  "telephone": "+81-561-53-1111",
+  "faxNumber": "+81-561-53-1000",
+  "foundingDate": "1977-10",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "488-0022",
+    "addressRegion": "愛知県",
+    "addressLocality": "尾張旭市",
+    "streetAddress": "狩宿新町2丁目27番地",
+    "addressCountry": "JP"
+  },
+  "description": "愛知県尾張旭市のスポーツ施設専門建設業。陸上競技場・野球場・サッカー場・テニスコート・校庭などの設計・施工・維持管理を行う。"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "対応している施設の種類は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "陸上競技場、野球・ソフトボール場、サッカー・ラグビー場、テニスコート、校庭・多目的広場のほか、ハンドボールコート・アーチェリー場・ゴルフ練習場などに対応しています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どの段階から相談できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "事前調査から計画・設計・施工・維持管理まで、トータルプランニングで対応しています。構想段階からご相談いただけます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "公認規格に対応した施設は施工できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "第3種公認陸上競技場、日本サッカー協会公認第1号サッカー場などの施工実績があります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "完成後のメンテナンスは頼めますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "営業品目にメンテナンスを含み、維持管理まで一貫して対応しています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "環境に配慮した舗装材はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "バイオポリエチレン人工芝「バイオターフ」、浄水発生土をリサイクルした「エコロミックス」、樹皮をリサイクルした「桧皮クレイ」などを取り扱っています。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="frame" aria-hidden="true"></div>
+<div class="side-rom vert" aria-hidden="true">CHUKYO SPORTS FACILITIES CO., LTD.</div>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="jp">株式会社中京スポーツ施設</span>
+      <span class="rom">CHUKYO SPORTS FACILITIES</span>
+    </a>
+    <nav class="main" id="nav" aria-label="メインナビゲーション">
+      <ul>
+      <li><a href="index.html" class="active" aria-current="page"><span class="nrom">HOME</span>ホーム</a></li>
+      <li><a href="business.html"><span class="nrom">BUSINESS</span>事業内容</a></li>
+      <li><a href="materials.html"><span class="nrom">MATERIALS</span>舗装材</a></li>
+      <li><a href="works.html"><span class="nrom">WORKS</span>施工実績</a></li>
+      <li><a href="company.html"><span class="nrom">COMPANY</span>会社案内</a></li>
+      <li><a href="recruit.html"><span class="nrom">RECRUIT</span>採用情報</a></li>
+      <li><a href="contact.html"><span class="nrom">CONTACT</span>お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <div class="hd-cta">
+      <a class="hd-tel" href="tel:0561531111">
+        <span class="lbl">TEL / HEAD OFFICE</span>
+        <span class="num">0561-53-1111</span>
+      </a>
+      <a class="hd-btn" href="contact.html">お問い合わせ</a>
+    </div>
+    <button class="hamb" id="hamb" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero grain" aria-label="メインビジュアル">
+  <div class="hero-slash" aria-hidden="true"></div>
+  <div class="hero-frame" aria-hidden="true"></div>
+  <div class="scrolldown" aria-hidden="true"><span class="vert">SCROLL DOWN</span><i></i></div>
+  <div class="hero-badge" aria-hidden="true">SPORTS<br>FACILITY<br>SPECIALIST<span class="arw"><svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></span></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1><span class="line">感動のシーンを</span><span class="line">支え続けます</span></h1>
+        <p class="lead">
+          <span class="line">機能性・安全性・快適性・コスト。</span><br>
+          <span class="line">そのすべてを満たす設計を、名古屋から。</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-onblue" href="contact.html">お問い合わせ<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+          <a class="btn btn-onblue" href="business.html" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.7)">事業内容を見る<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-photo" data-parallax data-base="none">
+        <img src="image/hero.jpg" alt="夜間照明に照らされた野球場。当社が施工したスポーツ施設" width="1440" height="900" fetchpriority="high">
+        <div class="ticket">
+          <div class="row">
+            <div><span class="tk-lbl">FOUNDED</span><span class="tk-val">1977</span></div>
+            <div><span class="tk-lbl">FIELDS</span><span class="tk-val">9</span></div>
+            <div><span class="tk-lbl">MATERIALS</span><span class="tk-val">11</span></div>
+          </div>
+          <div class="row">
+            <div><span class="tk-lbl">LICENSE</span><span class="tk-val sm">特定建設業／愛知県知事（特）第73649号</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ground grain" aria-labelledby="about-h">
+  <span class="secnum vert" aria-hidden="true">01 — ABOUT</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">ABOUT US</span>
+    <h2 id="about-h"><span class="line">スポーツ施設の、</span><span class="line">専門建設業です。</span></h2>
+    
+  </div>
+
+    <div class="lead-body rv">
+      <p>陸上競技場、野球場、サッカー場、テニスコート、校庭。人が走り、跳び、競い合う場所は、見えないところの設計と施工で決まります。株式会社中京スポーツ施設は1977年の創業以来、名古屋を中心に、機能的で安全・快適なスポーツ施設をつくり続けてきました。</p>
+      <p>スポーツ施設の建設において、適切なプランニングはもっとも重要なポイントと言っても過言ではありません。機能性・安全性・快適性・コスト、どれも欠けてはならない大切な要素です。これらすべてを考慮した優れた設計を行うために、永年のノウハウとプランニング力を充分に生かして、じっくりと検討します。</p>
+    </div>
+    <div class="stats rv">
+      <div class="stat">
+        <span class="en">FOUNDED</span>
+        <div class="num tnum">1977</div>
+        <p class="cap">1977年（昭和52年）10月 創業</p>
+      </div>
+      <div class="stat">
+        <span class="en">FIELDS</span>
+        <div class="num tnum"><span data-count="9">0</span></div>
+        <p class="cap">陸上・野球・サッカーなど9つの営業品目</p>
+      </div>
+      <div class="stat">
+        <span class="en">MATERIALS</span>
+        <div class="num tnum"><u><span data-count="11">0</span></u></div>
+        <p class="cap">用途に応じて選べる11種類の舗装材</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec grain" aria-labelledby="biz-h">
+  <span class="secnum vert" aria-hidden="true">02 — BUSINESS</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">BUSINESS</span>
+    <h2 id="biz-h"><span class="line">営業品目</span></h2>
+    <p>計画から維持管理まで、9つの領域でスポーツ施設を支えます。</p>
+  </div>
+
+    <div class="grid3">
+    <div class="gcard rv" data-d="0">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><rect x="4" y="6" width="26" height="22"/><path d="M4 12h26M10 6v22M10 18h20M10 23h20"/></svg></div>
+      <div class="rom">PLANNING</div>
+      <h3>プランニングシステム</h3>
+      <p>事前調査から計画・設計・施工・維持管理まで、トータルプランニングを実施します。</p>
+    </div>
+    <div class="gcard rv" data-d="1">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><rect x="3" y="9" width="28" height="16" rx="8"/><rect x="8" y="13" width="18" height="8" rx="4"/><path d="M17 9v4M17 21v4"/></svg></div>
+      <div class="rom">TRACK &amp; FIELD</div>
+      <h3>陸上</h3>
+      <p>全天候舗装による陸上競技場。第3種公認陸上競技場の施工実績があります。</p>
+    </div>
+    <div class="gcard rv" data-d="2">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M17 28 4 15 17 6l13 9z"/><path d="M11 15c3 3 9 3 12 0"/><circle cx="17" cy="21" r="2.4"/></svg></div>
+      <div class="rom">BASEBALL</div>
+      <h3>野球・ソフトボール</h3>
+      <p>人工芝舗装による野球場をはじめ、内野土・外野芝の各種仕様に対応します。</p>
+    </div>
+    <div class="gcard rv" data-d="0">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="12"/><path d="m17 10 5 3.6-1.9 5.9h-6.2L12 13.6z"/><path d="M17 5v5M27 13l-4.8 1.6M27 24l-4-4.6M7 24l4-4.6M7 13l4.8 1.6"/></svg></div>
+      <div class="rom">FOOTBALL</div>
+      <h3>サッカー・ラグビー</h3>
+      <p>ハイクッションターフ舗装。日本サッカー協会公認第1号サッカー場を施工しました。</p>
+    </div>
+    <div class="gcard rv" data-d="1">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><rect x="5" y="6" width="24" height="22"/><path d="M5 17h24M17 6v22M11 6v22M23 6v22"/></svg></div>
+      <div class="rom">TENNIS</div>
+      <h3>テニス</h3>
+      <p>グリーングラス舗装の硬式テニスコート、カラーコート舗装に対応します。</p>
+    </div>
+    <div class="gcard rv" data-d="2">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M3 26 17 8l14 18z"/><path d="M9 26v-6h6v6M21 20h5"/></svg></div>
+      <div class="rom">SCHOOL GROUND</div>
+      <h3>校庭・多目的広場</h3>
+      <p>ハイクッションターフ舗装など、多目的に使える校庭・広場をつくります。</p>
+    </div>
+    <div class="gcard rv" data-d="0">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17" r="11"/><path d="M17 6v22M6 17h22"/><circle cx="17" cy="17" r="4"/></svg></div>
+      <div class="rom">OTHER FACILITY</div>
+      <h3>その他スポーツ施設</h3>
+      <p>ハンドボールコート、アーチェリー場、ゴルフ練習場などにも対応します。</p>
+    </div>
+    <div class="gcard rv" data-d="1">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M21.5 6a6.5 6.5 0 0 0-8.2 8.2L6 21.5 9.5 25l7.3-7.3A6.5 6.5 0 0 0 25 9.5L21 13l-3-3z"/></svg></div>
+      <div class="rom">MAINTENANCE</div>
+      <h3>メンテナンス</h3>
+      <p>完成後の維持管理まで一貫して対応。施設を長く安全に使うための保守を行います。</p>
+    </div>
+    <div class="gcard rv" data-d="2">
+      <div class="bcircle"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M5 11h24l-2 17H7z"/><path d="M12 11V8a5 5 0 0 1 10 0v3"/></svg></div>
+      <div class="rom">PRODUCTS</div>
+      <h3>関連商品</h3>
+      <p>トップバインダー、ホロンキラーサンドなどの関連商品を取り扱っています。</p>
+    </div>
+    </div>
+    <p class="rv" style="margin-top:48px"><a class="btn btn-ghost" href="business.html">事業内容をくわしく見る<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a></p>
+  </div>
+</section>
+
+<section class="works-band grain" aria-labelledby="works-h">
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">WORKS</span>
+    <h2 id="works-h"><span class="line">施工実績</span></h2>
+    <p>大学キャンパスから公共施設まで。実際に使われている現場をご覧ください。</p>
+  </div>
+
+    <ul class="client-list rv">
+      <li>愛知学院大学 日進キャンパス</li>
+      <li>名古屋経済大学 グラウンド</li>
+      <li>日本福祉大学 美浜キャンパス</li>
+      <li>愛知県立大学 グラウンド</li>
+    </ul>
+  </div>
+  <div class="works-strip">
+    <figure class="wfig rv" data-d="0">
+      <img src="image/work-track-01.jpg" alt="陸上競技場の施工実績（全天候舗装（第3種公認陸上競技場））" loading="lazy" width="720" height="450">
+      <figcaption><span class="rom">TRACK &amp; FIELD</span>陸上競技場</figcaption>
+    </figure>
+    <figure class="wfig rv" data-d="1">
+      <img src="image/work-baseball-01.jpg" alt="野球場の施工実績（人工芝舗装（野球場））" loading="lazy" width="720" height="450">
+      <figcaption><span class="rom">BASEBALL</span>野球場</figcaption>
+    </figure>
+    <figure class="wfig rv" data-d="2">
+      <img src="image/work-soccer-01.jpg" alt="サッカー・ラグビー場の施工実績（ハイクッションターフ舗装（日本サッカー協会公認第1号サッカー場））" loading="lazy" width="720" height="450">
+      <figcaption><span class="rom">FOOTBALL</span>サッカー・ラグビー場</figcaption>
+    </figure>
+    <figure class="wfig rv" data-d="3">
+      <img src="image/work-tennis-01.jpg" alt="テニスコートの施工実績（グリーングラス舗装（硬式テニスコート））" loading="lazy" width="720" height="450">
+      <figcaption><span class="rom">TENNIS</span>テニスコート</figcaption>
+    </figure>
+  </div>
+  <div class="wrap" style="padding-top:56px;padding-bottom:72px">
+    <a class="btn btn-onblue rv" href="works.html">施工実績をすべて見る<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
+<section class="sec sec-ground grain" aria-labelledby="flow-h">
+  <span class="secnum vert" aria-hidden="true">03 — PLANNING</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">PLANNING</span>
+    <h2 id="flow-h"><span class="line">トータルプランニング</span></h2>
+    <p>事前調査から計画・設計・施工・維持管理まで、一貫して当社が担当します。</p>
+  </div>
+
+  </div>
+  <div class="wrap">
+    <div class="flow">
+    <div class="fstep rv" data-d="0">
+      <span class="bg tnum" aria-hidden="true">01</span>
+      <div class="cn">01</div>
+      <h3>事前調査</h3>
+      <p>現地の地盤・排水・日照・利用状況を調べ、課題を洗い出します。</p>
+    </div>
+    <div class="fstep rv" data-d="1">
+      <span class="bg tnum" aria-hidden="true">02</span>
+      <div class="cn">02</div>
+      <h3>計画・設計</h3>
+      <p>機能性・安全性・快適性・コストのすべてを考慮し、最適な仕様を設計します。</p>
+    </div>
+    <div class="fstep rv" data-d="2">
+      <span class="bg tnum" aria-hidden="true">03</span>
+      <div class="cn">03</div>
+      <h3>施工</h3>
+      <p>特定建設業の許可を持つ自社体制で、舗装から附帯工事までを施工します。</p>
+    </div>
+    <div class="fstep rv" data-d="3">
+      <span class="bg tnum" aria-hidden="true">04</span>
+      <div class="cn">04</div>
+      <h3>維持管理</h3>
+      <p>完成後の点検・補修まで対応し、施設を長く安全に使える状態に保ちます。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec grain" aria-labelledby="mat-h">
+  <span class="secnum vert" aria-hidden="true">04 — MATERIALS</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">MATERIALS</span>
+    <h2 id="mat-h"><span class="line">舗装材</span></h2>
+    <p>全天候舗装から人工芝、天然素材の改良土まで。用途と予算に応じて選定します。</p>
+  </div>
+
+    <div class="matlist">
+    <div class="matrow rv" data-d="0">
+      <span class="no">01</span>
+      <div>
+        <h3>ベルウエザーG・GW <span class="tag cert">WORLD ATHLETICS</span></h3>
+        <p>全天候型のポリウレタン系表層材。World Athletics（世界陸連）認証舗装材として、アスリートを足元から支えます。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="1">
+      <span class="no">02</span>
+      <div>
+        <h3>バイオターフ <span class="tag">ECO</span></h3>
+        <p>従来製品と同等以上の性能を備えながら、地球環境に配慮したバイオポリエチレン人工芝です。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="0">
+      <span class="no">03</span>
+      <div>
+        <h3>ハイクッションターフ</h3>
+        <p>より天然芝に近いフィーリングを実現した人工芝です。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="1">
+      <span class="no">04</span>
+      <div>
+        <h3>グリーングラス</h3>
+        <p>人工芝に砂を入れるだけのシンプルな工法。従来の全天候舗装の欠点であったメンテナンスの困難さを解決しました。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="0">
+      <span class="no">05</span>
+      <div>
+        <h3>カラーコート</h3>
+        <p>最高の精度と高度の平坦性、経済性を厳しく追求したコートです。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="1">
+      <span class="no">06</span>
+      <div>
+        <h3>エコロミックス <span class="tag">RECYCLE</span></h3>
+        <p>浄水場において上水を製造する過程で抽出され、廃棄されていた浄水発生土をリサイクル加工した改良土です。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="0">
+      <span class="no">07</span>
+      <div>
+        <h3>桧皮クレイ <span class="tag">RECYCLE</span></h3>
+        <p>天然の抗菌・殺菌・殺虫力と、長期にわたって腐敗しにくいスギ・ヒノキ樹皮（桧皮）をリサイクル加工した改良材です。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="1">
+      <span class="no">08</span>
+      <div>
+        <h3>ドライクレイ</h3>
+        <p>石灰岩を利用した天然の舗装材。グラウンド、園庭、広場などの運動施設に適するよう人工的に粒度調節を行っています。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="0">
+      <span class="no">09</span>
+      <div>
+        <h3>グリーンサーフェイス</h3>
+        <p>緑色変石岩を粉末にした人工砂です。比重が大きいため防塵効果があります。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="1">
+      <span class="no">10</span>
+      <div>
+        <h3>ハイアンツーカ</h3>
+        <p>粘土を高温焼成した多孔性物質に特殊粘結剤をミックスした、限りなく自然土に近い人工土です。</p>
+      </div>
+    </div>
+    <div class="matrow rv" data-d="0">
+      <span class="no">11</span>
+      <div>
+        <h3>グラウンドグラス</h3>
+        <p>繁殖が旺盛であるため、従来の日本芝施工に比べ低コストと短期間の芝地造成が可能になりました。</p>
+      </div>
+    </div>
+    </div>
+    <p class="rv" style="margin-top:48px"><a class="btn btn-ghost" href="materials.html">舗装材をくわしく見る<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a></p>
+  </div>
+</section>
+
+<section class="sec sec-dark grain" aria-labelledby="why-h">
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">WHY US</span>
+    <h2 id="why-h"><span class="line">選ばれる理由</span></h2>
+    
+  </div>
+
+  </div>
+  <div class="wrap">
+    <div class="why">
+    <div class="wcell rv" data-d="0">
+      <div class="cn">01</div>
+      <h3>特定建設業の許可と自社施工体制</h3>
+      <p>土木・とび土木・舗装・造園の4業種で特定建設業の許可（愛知県知事（特）第73649号）を受けています。</p>
+    </div>
+    <div class="wcell rv" data-d="1">
+      <div class="cn">02</div>
+      <h3>公認規格の施設を手がけた実績</h3>
+      <p>第3種公認陸上競技場、日本サッカー協会公認第1号サッカー場などの施工実績があります。</p>
+    </div>
+    <div class="wcell rv" data-d="0">
+      <div class="cn">03</div>
+      <h3>国土交通大臣表彰〈建設マスター〉3名</h3>
+      <p>2010年・2014年・2021年に、当社の技術者3名が優良施工者として顕彰されています。</p>
+    </div>
+    <div class="wcell rv" data-d="1">
+      <div class="cn">04</div>
+      <h3>愛知県との防災協定を締結</h3>
+      <p>災害の発生時・発生の恐れがある場合に、道路・河川等の公共土木施設へ緊急対応できる体制を整えています。</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-ground grain" aria-labelledby="comp-h">
+  <span class="secnum vert" aria-hidden="true">05 — COMPANY</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">COMPANY</span>
+    <h2 id="comp-h"><span class="line">会社案内</span></h2>
+    
+  </div>
+
+    <div class="deflist rv" style="max-width:var(--col)">
+      <div class="row"><dt>商号</dt><dd>株式会社中京スポーツ施設</dd></div>
+      <div class="row"><dt>代表取締役</dt><dd>正治美知子</dd></div>
+      <div class="row"><dt>創業</dt><dd>1977年（昭和52年）10月</dd></div>
+      <div class="row"><dt>本社</dt><dd>〒488-0022 愛知県尾張旭市狩宿新町2丁目27番地<br>TEL <a class="tlink" href="tel:0561531111">0561-53-1111</a>（代）／ FAX 0561-53-1000</dd></div>
+      <div class="row"><dt>名古屋支店</dt><dd>〒465-0092 愛知県名古屋市名東区社台一丁目60番 エイコービル3F<br>TEL <a class="tlink" href="tel:0527686200">052-768-6200</a>／ FAX 052-768-6205</dd></div>
+      <div class="row"><dt>建設業許可</dt><dd>特定建設業／愛知県知事（特）第73649号<br>土木工事業・とび土木工事業・舗装工事業・造園工事業</dd></div>
+    </div>
+    <p class="rv" style="margin-top:48px"><a class="btn btn-ghost" href="company.html">会社案内をくわしく見る<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a></p>
+  </div>
+</section>
+
+<section class="sec grain" aria-labelledby="faq-h">
+  <span class="secnum vert" aria-hidden="true">06 — FAQ</span>
+  <div class="wrap">
+  <div class="sec-head rv">
+    <span class="en">FAQ</span>
+    <h2 id="faq-h"><span class="line">よくあるご質問</span></h2>
+    
+  </div>
+
+    <div class="faq rv">
+    <details open>
+      <summary>対応している施設の種類は？</summary>
+      <div class="ans">陸上競技場、野球・ソフトボール場、サッカー・ラグビー場、テニスコート、校庭・多目的広場のほか、ハンドボールコート・アーチェリー場・ゴルフ練習場などに対応しています。</div>
+    </details>
+    <details>
+      <summary>どの段階から相談できますか？</summary>
+      <div class="ans">事前調査から計画・設計・施工・維持管理まで、トータルプランニングで対応しています。構想段階からご相談いただけます。</div>
+    </details>
+    <details>
+      <summary>公認規格に対応した施設は施工できますか？</summary>
+      <div class="ans">第3種公認陸上競技場、日本サッカー協会公認第1号サッカー場などの施工実績があります。</div>
+    </details>
+    <details>
+      <summary>完成後のメンテナンスは頼めますか？</summary>
+      <div class="ans">営業品目にメンテナンスを含み、維持管理まで一貫して対応しています。</div>
+    </details>
+    <details>
+      <summary>環境に配慮した舗装材はありますか？</summary>
+      <div class="ans">バイオポリエチレン人工芝「バイオターフ」、浄水発生土をリサイクルした「エコロミックス」、樹皮をリサイクルした「桧皮クレイ」などを取り扱っています。</div>
+    </details>
+    </div>
+  </div>
+</section>
+
+<section class="ctaband grain" aria-labelledby="cta-h">
+  <div class="cslash" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="en">CONTACT</span>
+    <h2 id="cta-h"><span class="line">スポーツ施設のことなら、</span><span class="line">まずはご相談ください。</span></h2>
+    <p>新設・改修・メンテナンスのいずれも、事前調査の段階からご相談いただけます。</p>
+    <div class="tels">
+      <div class="tel">
+        <span class="lbl">HEAD OFFICE / 本社</span>
+        <a href="tel:0561531111">0561-53-1111</a>
+        <div class="sub">（代）FAX 0561-53-1000</div>
+      </div>
+      <div class="tel">
+        <span class="lbl">NAGOYA BRANCH / 名古屋支店</span>
+        <a href="tel:0527686200">052-768-6200</a>
+        <div class="sub">FAX 052-768-6205</div>
+      </div>
+    </div>
+    <a class="btn btn-onblue" href="contact.html">お問い合わせフォーム<svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+  </div>
+</section>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="ftop">
+      <div>
+        <div class="fname">株式会社中京スポーツ施設</div>
+        <div class="from">CHUKYO SPORTS FACILITIES CO., LTD.</div>
+        <div class="fadr">
+          <b>本社</b><br>
+          〒488-0022 愛知県尾張旭市狩宿新町2丁目27番地<br>
+          TEL <a href="tel:0561531111">0561-53-1111</a>（代）／ FAX 0561-53-1000
+        </div>
+        <div class="fadr">
+          <b>名古屋支店</b><br>
+          〒465-0092 愛知県名古屋市名東区社台一丁目60番 エイコービル3F<br>
+          TEL <a href="tel:0527686200">052-768-6200</a>／ FAX 052-768-6205
+        </div>
+        <div class="fadr">
+          <b>E-MAIL</b><br>
+          <a href="mailto:css@chukyosports.com">css@chukyosports.com</a>
+        </div>
+      </div>
+      <div>
+        <nav class="flinks" aria-label="フッターナビゲーション">
+        <a href="index.html">ホーム</a>
+        <a href="business.html">事業内容</a>
+        <a href="materials.html">舗装材</a>
+        <a href="works.html">施工実績</a>
+        <a href="company.html">会社案内</a>
+        <a href="recruit.html">採用情報</a>
+        <a href="contact.html">お問い合わせ</a>
+        <a href="privacy.html">個人情報保護方針</a>
+        </nav>
+        <div class="lic">
+          特定建設業／愛知県知事（特）第73649号<br>
+          土木工事業・とび土木工事業・舗装工事業・造園工事業
+        </div>
+      </div>
+    </div>
+    <div class="copy">&copy; 株式会社中京スポーツ施設 All Rights Reserved.</div>
+  </div>
+</footer>
+<a class="fixcta" href="contact.html">
+  <span><span class="rom">CONTACT</span>お問い合わせ・ご相談</span><svg width="18" height="10" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg>
+</a>
+<div class="spcta">
+  <a class="a1" href="tel:0561531111">電話する</a>
+  <a class="a2" href="contact.html">お問い合わせ</a>
+</div>
+<script>
+(function(){
+  var hamb=document.getElementById('hamb'),nav=document.getElementById('nav');
+  if(hamb&&nav){
+    hamb.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      hamb.classList.toggle('open',open);
+      hamb.setAttribute('aria-expanded',open?'true':'false');
+      document.body.style.overflow=open?'hidden':'';
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        nav.classList.remove('open');hamb.classList.remove('open');document.body.style.overflow='';
+      });
+    });
+  }
+
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* スクロールで fade-up（80ms stagger） */
+  var rv=document.querySelectorAll('.rv');
+  if(reduce||!('IntersectionObserver' in window)){
+    rv.forEach(function(el){el.classList.add('in');});
+  }else{
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        var d=parseInt(e.target.getAttribute('data-d')||'0',10);
+        setTimeout(function(){e.target.classList.add('in');},d*80);
+        io.unobserve(e.target);
+      });
+    },{rootMargin:'0px 0px -12% 0px',threshold:.08});
+    rv.forEach(function(el){io.observe(el);});
+  }
+
+  /* 数値のカウントアップ */
+  var nums=document.querySelectorAll('[data-count]');
+  if(nums.length){
+    if(reduce||!('IntersectionObserver' in window)){
+      nums.forEach(function(el){el.textContent=el.getAttribute('data-count');});
+    }else{
+      var io2=new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if(!e.isIntersecting)return;
+          var el=e.target,to=parseInt(el.getAttribute('data-count'),10),t0=null;
+          function step(ts){
+            if(!t0)t0=ts;
+            var p=Math.min((ts-t0)/1200,1);
+            el.textContent=Math.floor(to*(1-Math.pow(1-p,3)));
+            if(p<1)requestAnimationFrame(step);else el.textContent=to;
+          }
+          requestAnimationFrame(step);io2.unobserve(el);
+        });
+      },{threshold:.5});
+      nums.forEach(function(el){io2.observe(el);});
+    }
+  }
+
+  /* 追従CTAチップ（ヒーロー／下層ヘッダーを抜けたら出す） */
+  var fc=document.querySelector('.fixcta');
+  if(fc&&!reduce){
+    var trig=document.querySelector('.hero')||document.querySelector('.phead');
+    var th=trig?trig.offsetHeight:400;
+    window.addEventListener('scroll',function(){
+      fc.classList.toggle('show',window.scrollY>th*0.85);
+    },{passive:true});
+  }else if(fc){fc.classList.add('show');}
+
+  /* ヒーローの軽いパララックス（0.15倍） */
+  var pl=document.querySelectorAll('[data-parallax]');
+  if(pl.length&&!reduce){
+    window.addEventListener('scroll',function(){
+      var y=window.scrollY;
+      if(y>window.innerHeight)return;
+      pl.forEach(function(el){el.style.transform=el.getAttribute('data-base')+' translateY('+(y*0.15)+'px)';});
+    },{passive:true});
+  }
+})();
+</script>
+</body>
+</html>
